@@ -1,7 +1,3 @@
-.
-├── Pseudocode_Linked_List.docx
-└── README.md
-```[cite: 11]
 
 ### Project Artifacts
 
